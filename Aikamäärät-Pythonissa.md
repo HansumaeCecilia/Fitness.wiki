@@ -8,9 +8,10 @@ Python ei suoraan sisällä päivämäärä-kellonaika tietotyyppejä. Ne saa k�
 import datetime
 `` 
 
-```python
-## Päiväyksen muodostaminen
+## Päivämäärän muodostaminen
 
+```python
+# Päiväyksen muodostaminen
 year = 2023
 month = 3
 day = 17
@@ -19,22 +20,27 @@ date = datetime.datetime(year, month, day)
 print(date)
 ```
 
-```python
-## Ajantasaisen päiväyksen ja kellonajan muodostaminen
+## Kuluva päivä ja kellonaika
 
+```python
+# Ajantasaisen päiväyksen ja kellonajan muodostaminen
 just_now = datetime.datetime.now()
 print(just_now)
 ```
 
+## Kahden päivämäärän ero päivinä
+
 ```python
-## Aikaero päiväyksien välillä (ajantasaisen ajan mukaan)
+# Aikaero päiväyksien välillä (ajantasaisen ajan mukaan)
 
 difference = just_now - date
 print(difference)
 ```
 
+## Kahden päivämäärän ero päivinä 2
+
 ```python
-## Aikaero päiväyksien välillä (erikseen valitut päivämäärät)
+# Aikaero päiväyksien välillä (erikseen valitut päivämäärät)
 
 def datediff(d1, d2):
     d1 = datetime.datetime.strptime(d1, "%Y-%m-%d")
