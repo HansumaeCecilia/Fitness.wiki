@@ -6,8 +6,10 @@ Python ei suoraan sisällä päivämäärä-kellonaika tietotyyppejä. Ne saa k�
 # Esimerkkejä päivämäärien, tiedostojen ja JSON-tiedostojen käytöstä
 
 import datetime
+`` 
 
-# Päiväyksen muodostaminen
+```python
+## Päiväyksen muodostaminen
 
 year = 2023
 month = 3
@@ -15,18 +17,24 @@ day = 17
 
 date = datetime.datetime(year, month, day)
 print(date)
+```
 
-# Ajantasaisen päiväyksen ja kellonajan muodostaminen
+```python
+## Ajantasaisen päiväyksen ja kellonajan muodostaminen
 
 just_now = datetime.datetime.now()
 print(just_now)
+```
 
-# Aikaero päiväyksien välillä (ajantasaisen ajan mukaan)
+```python
+## Aikaero päiväyksien välillä (ajantasaisen ajan mukaan)
 
 difference = just_now - date
 print(difference)
+```
 
-# Aikaero päiväyksien välillä (erikseen valitut päivämäärät)
+```python
+## Aikaero päiväyksien välillä (erikseen valitut päivämäärät)
 
 def datediff(d1, d2):
     d1 = datetime.datetime.strptime(d1, "%Y-%m-%d")
