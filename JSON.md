@@ -59,6 +59,15 @@ file_to_use.close()
 print(data)
 ```
 
+## Tiedostoon lisääminen with-rakenteen avulla
+Seuraavassa esimerkissä on käytetty with-rakennetta, joka huolehtii automaattisesti tiedoston sulkemisesta ja muistin siistimisestä kirjoitusoperaation jälkeen:
+
+```python
+# Lisätään toinen JSON-objekti tiedoston loppuun
+with open('kuntoilijat.json', 'a') as file_to_use:
+    json.dump(jumppari2, file_to_use)
+```
+
 ## Useamman sanakirjan tallennus JSON-tiedostoksi
 Sanakirjoista voi muodostaa listan. Listaa puolestaan voi käyttää pinona, josta saadaan ensimmäisen sinne viimeksi lisätty sanakirja.
 
