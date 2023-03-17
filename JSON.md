@@ -99,12 +99,12 @@ with open('kuntoilijat.json', 'r') as file_to_use:
 ```json
 [
     {
-        "nimi": "Erkki",
+        "Nimi": "Erkki",
         "Pituus": 171,
         "Paino": 75.5
     },
     {
-        "nimi": "Aapo",
+        "Nimi": "Aapo",
         "Pituus": 180,
         "Paino": 74.5
     }
