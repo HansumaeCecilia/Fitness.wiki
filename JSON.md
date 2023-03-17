@@ -58,3 +58,26 @@ data = json.load(file_to_use)
 file_to_use.close()
 print(data)
 ```
+
+## Useamman sanakirjan tallennus JSON-tiedostoksi
+Sanakirjoista voi muodostaa listan. Listaa puolestaan voi käyttää pinona, josta saadaan ensimmäisen sinne viimeksi lisätty sanakirja.
+
+```python
+# Luodaan tyhjä lista pinon perustaksi
+jumppari_lista = []
+
+# Lisätään jumpparit listaan
+jumppari_lista.append(jumppari)
+jumppari_lista.append(jumppari2)
+print(jumppari_lista)
+
+# Avataan tiedosto kirjoitustilaan ja tallennetaan lista
+with open('kuntoilijat.json', 'w') as file_to_use:
+    json.dump(jumppari_lista, file_to_use)
+
+# Avataan tiedosto lukutilaan
+with open('kuntoilijat.json', 'r') as file_to_use:
+    read_data = json.load(file_to_use)
+    last_data = read_data.pop()
+    print(last_data)
+```
