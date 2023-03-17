@@ -24,4 +24,4 @@ JSON-muotoon muuttaminen on perusteltua silloin, kun tiedot halutaan tallentaa t
 `'a'` | Lisäystila (append): tallennus tapahtuu tiedoston loppuun, vanhat tiedot säilyvät
 `'x'` | Luontitila (create): luo uuden tiedoston, antaa virheen, jos ennestään olemassa
 
-Edellisiin moodeihin voidaan vielä yhdistää `'t'`-tekstimuoto tai `'b'`-binäärimuoto. Tekstimuoto on oletus.
+Edellisiin moodeihin voidaan vielä yhdistää `t`-tekstimuoto tai `b`-binäärimuoto. Tekstimuoto on oletus.
