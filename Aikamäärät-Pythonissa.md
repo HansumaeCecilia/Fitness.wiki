@@ -15,4 +15,9 @@ day = 17
 
 date = datetime.datetime(year, month, day)
 print(date)
+
+# Ajantasaisen päiväyksen ja kellonajan muodostaminen
+
+just_now = datetime.datetime.now()
+print(just_now)
 ```
