@@ -75,10 +75,13 @@ Sanakirjoista voi muodostaa listan. Listaa puolestaan voi käyttää pinona, jos
 # Luodaan tyhjä lista pinon perustaksi
 jumppari_lista = []
 
+# Määritellään Python-sanakirja
+jumppari = {'nimi': 'Erkki', 'Pituus': 171, 'Paino': 75.5}
+jumppari2 = {'nimi': 'Essi', 'Pituus': 165, 'Paino': 61.2}
+
 # Lisätään jumpparit listaan
 jumppari_lista.append(jumppari)
 jumppari_lista.append(jumppari2)
-print(jumppari_lista)
 
 # Avataan tiedosto kirjoitustilaan ja tallennetaan lista
 with open('kuntoilijat.json', 'w') as file_to_use:
