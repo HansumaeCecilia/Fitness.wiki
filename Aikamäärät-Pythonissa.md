@@ -6,7 +6,7 @@ Python ei suoraan sisällä päivämäärä-kellonaika tietotyyppejä. Ne saa k�
 # Esimerkkejä päivämäärien, tiedostojen ja JSON-tiedostojen käytöstä
 
 import datetime
-`` 
+```
 
 ## Päivämäärän muodostaminen
 
